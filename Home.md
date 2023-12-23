@@ -1,1 +1,3 @@
-Welcome to the docs wiki!
+After many years of development experience, I realised that despite the diversity in languages and tools, there is a remarkable similarity in many projects regarding database and architectural design. I aim to compile these commonalities and insights to provide a reference that can be applied to your projects. My goal is to help you minimise the time spent on repetitive tasks, allowing you to focus more on unique aspects of your work. 
+
+This collection of practices and patterns is designed to serve as a helpful guide in navigating the complexities of project development, offering a streamlined approach to common challenges.
