@@ -16,7 +16,7 @@ Topics about startup projects. Please leave a message if you have any feedback.
 * Inbox Messages and Notifications
 * Notifications
 
-3. Key features for a startup project
+# Key features of a startup project
 * Logging
 * API Framework
 * Backend Tasks
